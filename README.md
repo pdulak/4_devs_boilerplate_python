@@ -1,6 +1,6 @@
 # AI Devs 4 - Python Boilerplate
 
-Python equivalent of the 4_boiler_js boilerplate for the AI Devs 4 course. Demonstrates three patterns: structured output, function calling (agentic loop), and an HTTP server with session memory.
+Python boilerplate for the AI Devs 4 course. Demonstrates three patterns: structured output, function calling (agentic loop), and an HTTP server with session memory.
 
 ## Setup
 
@@ -60,14 +60,3 @@ curl -X POST http://127.0.0.1:3000 \
 - `03_http_server/` - HTTP server with per-session conversation memory and hub registration
 - `logs/` - Auto-created, gitignored session JSON logs
 
-## Library mapping (JS -> Python)
-
-| JS | Python |
-|----|--------|
-| `openai` | `openai` |
-| `@instructor-ai/instructor` | `instructor` |
-| `zod` | `pydantic` |
-| `chalk` | `rich` |
-| `dotenv` | `python-dotenv` |
-| Node `http` | `http.server` |
-| `fetch` | `httpx` |
