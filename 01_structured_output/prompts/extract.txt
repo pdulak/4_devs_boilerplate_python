@@ -1,0 +1,6 @@
+Extract structured information about the person described below.
+
+Text:
+{{TEXT}}
+
+Return a JSON object with: name, age (integer), skills (list of strings), and a one-sentence summary.
